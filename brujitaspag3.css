@@ -1,0 +1,86 @@
+@font-face {
+  font-family: "Lugrasimo";
+  src: url('fonts/Lugrasimo-Regular.ttf');
+
+}
+@font-face {
+  font-family: "BethEllen";
+  src: url('fonts/BethEllen-Regular.ttf');
+}
+body{
+background-color: #ddcdb0;
+font-family: "Lugrasimo";
+}
+.imagentitulopagina3{
+     text-align: center;
+
+}
+.encabezadopersonajes{
+       font-size: 2.5rem;
+    font-family: "BethEllen";
+    text-align: center;
+    color: rgb(20, 20, 20);
+
+    }
+button{
+    
+    color:  rgb(43, 42, 41);
+    border-color: rgb(43, 42, 41);
+    border-radius: 5px;
+}
+button{
+  margin: 1%;
+  padding: 1%;
+ 
+
+}
+.botones{
+    text-align: center;
+
+}
+.confirma{
+    background-color: #ddcdb0;
+    font-family: "Lugrasimo";
+
+}
+
+#cancelar{
+    background-color: #ddcdb0;
+    font-family: "Lugrasimo";
+}
+
+.flex1{
+    display: flex; 
+    align-items: center; 
+    gap: 40px;
+    font-size: 1.5rem;
+
+}
+.texto1{
+      font-size: 1.8rem;
+    font-family: "BethEllen";
+    text-align: center;
+    
+}
+.flex2{
+    display: flex; 
+    align-items: center; 
+    gap: 50px;
+    font-size: 1.8rem;
+      margin: 20px;
+    padding: 10px;
+    border-color: rgba(180, 169, 7, 0.863);
+    border-style: solid;
+    border-width: 8px;
+}
+.flex3{
+    display: flex; 
+    align-items: center; 
+    gap: 50px;
+    font-size: 1.8rem;
+      margin: 20px;
+    padding: 10px;
+    border-color: rgba(134, 68, 221, 0.863);
+    border-style: solid;
+    border-width: 8px;
+}

@@ -1,0 +1,130 @@
+@font-face {
+  font-family: "Lugrasimo";
+  src: url('fonts/Lugrasimo-Regular.ttf');
+}
+
+body{
+background-color: #ffffff;
+font-family: "Lugrasimo";
+}
+h1{
+    color: #548860;
+    font-size: 5rem;
+}
+
+button{
+    
+    color:  rgb(255, 188, 87);
+    border-color: rgb(255, 188, 87);
+    border-radius: 5px;
+}
+button{
+  margin: 1%;
+  padding: 1%;
+ 
+
+
+}
+.botones{
+    text-align: center;
+
+}
+.confirma{
+    background-color: #0b0b16;
+    font-family: "Lugrasimo";
+
+}
+
+#cancelar{
+    background-color: #0b0b16;
+    font-family: "Lugrasimo";
+
+}
+.imagentitulo{
+    text-align: center;
+}
+.imagen1{
+    text-align: center;
+
+
+}
+.titulosinopsis{
+    font-size: 2rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+    color: chocolate;
+    
+ }
+.textosinopsis{
+     font-size: 2rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+}
+
+.flex1{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #0b0b16;
+     font-size: 1.8rem;
+      font-family: "Lugrasimo";
+}
+.separador{
+    text-align: center;
+}
+.flex1{
+     display: flex;
+    align-items: center; 
+    gap: 20px;
+}
+.texto1{
+      font-size: 2rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+}
+.texto2{
+      font-size: 2rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+    color: chocolate
+}
+.texto3{
+      font-size: 1.8rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+    color: burlywood;
+    background-color: #0b0b16;
+    margin: 20px;
+    padding: 10px;
+    border-color: chocolate;
+    border-style: solid;
+    border-width: 8px;
+}
+.texto4{
+      font-size: 1.9rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+}
+.texto5{
+      font-size: 2.3rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+}
+.texto6{
+      font-size: 1.8rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+}
+.texto7{
+      font-size: 1.8rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+}
+
+.imagenfinal{
+       text-align: center;
+}
+
+
+
+

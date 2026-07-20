@@ -1,0 +1,97 @@
+@font-face {
+    font-family: ;
+
+
+}
+body{background-color: rgb(20, 17, 18);
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+h1{
+    color: rgb(252, 165, 52);
+    font-size: 4rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+img{
+    width: 500px;
+
+}
+button{
+    background-color: rgb(253, 243, 195);
+    color: rgb(255, 245, 189);
+    border: olive;
+    border-radius: 5px;
+}
+button{
+
+    margin: 4%;
+    padding: 3%;
+
+}
+
+.confirma{
+    background-color: khaki;
+    background-image: url(img/papa\ rellena.jpg)
+
+}
+
+#cancelar{
+    background-color: khaki;
+}
+
+.encabezado{
+    color: rgb(253, 243, 195);
+    width: 60%;
+    margin-left: 20%;
+    margin-right: 20%;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.contenido{
+color: rgb(253, 243, 195);
+
+}
+.botones{
+    width: 30%;
+    margin-left: 35%;
+    margin-right: 35%;
+   text-align: center;
+}
+.texto0{
+ color: rgb(253, 243, 195);
+    text-align: center;
+    background-color: sienna;}
+
+.texto1{
+    color: brown;
+    text-align: center;
+    background-color: sandybrown;
+}
+.texto2{
+    color: rgb(253, 243, 195);
+    text-align: center;
+    background-color: sienna;
+
+}
+   
+
+    .texto3{
+    color: brown;
+    text-align: center;
+    background-color: sandybrown;
+ 
+    }
+h4{ 
+   color: rgb(252, 165, 52);
+   font-size: 4rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+   
+}
+    .textodentro{
+        font-style: italic;
+        font-size: 1.5rem;
+    color: rgb(20, 17, 18);
+      
+}
