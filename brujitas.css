@@ -46,45 +46,65 @@ button{
 }
 .imagen1{
     text-align: center;
+    padding-bottom: 3rem;
 
 
 }
 .titulosinopsis{
-    font-size: 2rem;
+    font-size: 2.5rem;
     font-family: "Lugrasimo";
     text-align: center;
     color: chocolate;
     
  }
 .textosinopsis{
-     font-size: 2rem;
+     font-size: 1.9rem;
     font-family: "Lugrasimo";
+    padding-left: 5rem;
+     padding-right: 5rem;
     text-align: center;
 }
 
 .flex1{
     display: flex;
+    padding-right: 3rem;
     align-items: center;
     gap: 20px;
     color: #0b0b16;
-     font-size: 1.8rem;
+     font-size: 1.6rem;
       font-family: "Lugrasimo";
+       background-color: white;
+       margin: 20px;
+       padding: 10px;
+      border-color: chocolate;
+    border-style:inset;
+    border-width: 5px;
 }
 .separador{
+    padding-top: 1.8rem;
+       padding-bottom: 3rem;
     text-align: center;
+
 }
 .flex1{
      display: flex;
     align-items: center; 
     gap: 20px;
+    padding-left: 2rem;
 }
 .texto1{
-      font-size: 2rem;
+      font-size: 1.9rem;
+      padding-left: 4rem;
+     padding-right: 4rem;
+     padding-top: 3rem;
     font-family: "Lugrasimo";
     text-align: center;
+    color:#0b0b16;
 }
 .texto2{
       font-size: 2rem;
+       padding-top: 1.8rem;
+       padding-bottom: 3rem;
     font-family: "Lugrasimo";
     text-align: center;
     color: chocolate
@@ -103,27 +123,58 @@ button{
 }
 .texto4{
       font-size: 1.9rem;
+        padding-left: 4rem;
+     padding-right: 4rem;
+     padding-top: 3rem;
+      padding-bottom: 3rem;
     font-family: "Lugrasimo";
     text-align: center;
 }
 .texto5{
-      font-size: 2.3rem;
+      font-size: 2.2rem;
+       padding-left: 4rem;
+     padding-right: 4rem;
+    padding-top: 10rem;
+      padding-bottom: 3rem;
     font-family: "Lugrasimo";
     text-align: center;
 }
 .texto6{
-      font-size: 1.8rem;
+      font-size: 2rem;
     font-family: "Lugrasimo";
     text-align: center;
+    margin: 20px;
+    padding: 10px;
 }
 .texto7{
       font-size: 1.8rem;
+      padding-left: 4rem;
+     padding-right: 4rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+}
+.texto8{
+      font-size: 1.8rem;
+      padding-top: 1.5rem;
+      padding-bottom: 1.5rem;
+    font-family: "Lugrasimo";
+    text-align: center;
+}
+.texto9{
+      font-size: 1.8rem;
+      padding-left: 4rem;
+     padding-right: 4rem;
+        padding-bottom: 2.5rem;
     font-family: "Lugrasimo";
     text-align: center;
 }
 
+
 .imagenfinal{
        text-align: center;
+       padding-bottom: 10rem;
+
+
 }
 
 
