@@ -21,7 +21,7 @@
         </nav>
     </div>
 </header>
-<main>
+<>
     <section class="encabezado">
         <h3></h3>
     </section>
@@ -32,40 +32,34 @@
       <section class="encabezadopersonajes">
         <h3>Personajes</h3>
     </section>
-
-<div class="row">
-  <div class="col-4">
-    <div id="list-example" class="list-group">
-      <a class="list-group-item list-group-item-action" href="#list-item-1">Item 1</a>
-      <a class="list-group-item list-group-item-action" href="#list-item-2">Item 2</a>
-      <a class="list-group-item list-group-item-action" href="#list-item-3">Item 3</a>
-      <a class="list-group-item list-group-item-action" href="#list-item-4">Item 4</a>
-    </div>
-  </div>
-  <div class="col-8">
-    <div data-bs-spy="scroll" data-bs-target="#list-example" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
-        <h4 id="list-item-1">Coco</h4>
-          <div class="flex1">
-         <img src="img/coco1.png" width="420px" height="450px" alt=" Coco">
-      <p>Coco es una nena brillante y optimista. Al no ser parte de la sociedad de los Brujos y haber sido criada como una pueblerina más que veía el encanto de la magia desde fuera, siempre tuvo un gran entusiasmo acerca de todo lo que la involucraba. Incluso los dibujos mas simples eran capaces de llenarla de asombro y dejarla observando con gran curiosidad. Coco realmente ama la magia. El hechizo que provocó el desencadenante para que Coco se enamorara de ella fue uno simple, el cuál mas adelante, se nos es revelado que fue diseñado por Oruggio, el Ojo Vigilante del Atelier del maestro que la tomó de Aprendiz, Qifrey.  Este consistía en una piedra que al ser pisada producia un brillo, marcando un camino que ofrecía una experiencia mágica a cualquiera que caminara sobre ellos. La especialidad de Coco al dibujar son las líneas rectas y las formas mas simples, pero su punto más fuerte es su habilidad para formar estrategias e ideas que son de gran ayuda para salir de varias situaciones con sus compañeras a lo largo de la historia.</p>
-     <img src="img/coco2.png" width="370px" height="520px" alt=" Coco">
-            </div>
-
-      <h4 id="list-item-2">Item 2</h4>
-
-      <p>...</p>
-      <h4 id="list-item-3">Item 3</h4>
-      <p>...</p>
-      <h4 id="list-item-4">Item 4</h4>
-      <p>...</p>
-    </div>
-  </div>
-</div>
-    
-   
-        <p>/p>
-        
-
+<nav id="navbar-example2" class="navbar bg-body-tertiary px-3 mb-3">
+  <ul class="nav nav-pills">
+    <li class="nav-item">
+      <a class="nav-link" href="#scrollspyHeading1">Coco</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#scrollspyHeading2">Agott</a>
+    </li>
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Dropdown</a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#scrollspyHeading3">Richeh</a></li>
+        <li><a class="dropdown-item" href="#scrollspyHeading4">Tetia</a></li>
+        <li><hr class="dropdown-divider"></li>
+        <li><a class="dropdown-item" href="#scrollspyHeading5">Qifrey</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+<div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" class="scrollspy-example bg-body-tertiary p-3 rounded-2" tabindex="0">
+ <section class="flex1">
+  <h4 id="scrollspyHeading1"> <div class="card" style="width: 19rem;">
+    <img src="img/coco1.png" class="card-img-top" alt="Coco">
+  <div class="card-body">
+    <p class="card-text">Coco</p></h4>
+  <p>Coco es una nena brillante y optimista. Al no ser parte de la sociedad de los Brujos y haber sido criada como una pueblerina más que veía el encanto de la magia desde fuera, siempre tuvo un gran entusiasmo acerca de todo lo que la involucraba. Incluso los dibujos mas simples eran capaces de llenarla de asombro y dejarla observando con gran curiosidad. Coco realmente ama la magia. El hechizo que provocó el desencadenante para que Coco se enamorara de ella fue uno simple, el cuál mas adelante, se nos es revelado que fue diseñado por Oruggio, el Ojo Vigilante del Atelier del maestro que la tomó de Aprendiz, Qifrey.  Este consistía en una piedra que al ser pisada producia un brillo, marcando un camino que ofrecía una experiencia mágica a cualquiera que caminara sobre ellos. La especialidad de Coco al dibujar son las líneas rectas y las formas mas simples, pero su punto más fuerte es su habilidad para formar estrategias e ideas que son de gran ayuda para salir de varias situaciones con sus compañeras a lo largo de la historia.</p>
+  <img src="img/coco2.png" width="450px" height="450px" alt=" Coco">
+</section>
 <section class="texto1">
 <h2>Apariencia</h2>
 </section>
@@ -76,26 +70,100 @@ Al inicio de la historia usa un vestido blanco sencillo mientras trabajaba en la
      <img src="img/coco3 (2).jpg" width="300px" height="300px" alt=" Coco">
 </div>
     </div>
-  <div class="flex1">
-        <h1>Agott</h1>
-        <img src="img/agott2.png" width="440px" height="350px" alt=" Agott">
-        <p>Agott es una joven aprendiz de bruja en el Atelier de Qifrey, siendo ella la más experimentada de sus aprendices. Es parte de la famosa Familia Arkrome, quienes han trabajado como bibliotecarios de la Torre de Tomos durante generaciones. Espera desarrollar sus habilidades lo suficiente como para convertirse en una bibliotecaria de la torre algún día y demostrarle a su familia que es merecedora de su lugar.
+      <section class="flex1">
+  <h4 id="scrollspyHeading2"></h4>
+   <h4 id="scrollspyHeading2"> <div class="card" style="width: 19.3rem; height: 19.3rem">
+    <img src="img/agott2.png" width="480px" height="370px" class="card-img-top" alt="Agott">
+  <div class="card-body">
+    <p class="card-text">Agott</p></h4>
+  <p>Agott es una joven aprendiz de bruja en el Atelier de Qifrey, siendo ella la más experimentada de sus aprendices. Es parte de la famosa Familia Arkrome, quienes han trabajado como bibliotecarios de la Torre de Tomos durante generaciones. Espera desarrollar sus habilidades lo suficiente como para convertirse en una bibliotecaria de la torre algún día y demostrarle a su familia que es merecedora de su lugar.
 Agott es una aprendiz cohibida y tajante, pero a la vez ambiciosa. Parece sufrir de problemas de autoestima y no lleva bien el ser percibida como alguien corriente, queriendo probar constantemente que es capaz. Tiende a pagar su frustración con aquellos que considera inferiores a ella o los que son muy ingenuos en su percepción de la magia.
 Se toma mucho más en serio sus estudios mágicos que el resto de las aprendices, tiende a centrarse en que aún tiene que aprender y conseguir muchas cosas, lo cual la lleva a expresar frecuentemente frustración ante su progreso actual.
-
-</p>
-        <img src="img/agott1.png" width="400px" height="560px" alt=" Agott">
-            </div>
-
-<section class="texto1">
+  </p>
+     <img src="img/agott1.png" width="530px" height="530px" alt=" Agott">
+      </section>
+  <section class="texto1">
 <h2>Apariencia</h2>
 </section>
 <div class="flex3">
-<p>Agott tiene los ojos de un color amatista y el pelo corto y rizado, de un color negro, ocasional mente coloreado de morado oscuro. Lleva el uniforme del atelier de Qifrey, como el resto de sus aprendices. Suele tener una expresión seria.
-
-</p>
-     <img src="img/agott3.jpg" width="300px" height="300px" alt=" Agott">
+<p>Agott tiene los ojos de un color amatista y el pelo corto y rizado, de un color negro, ocasional mente coloreado de morado oscuro. Lleva el uniforme del atelier de Qifrey, como el resto de sus aprendices. Suele tener una expresión seria.</p>
+<img src="img/agott3.jpg" width="300px" height="300px" alt=" Agott">
 </div>
+   </section>
+  </section>
+   <section class="flex1">
+  <h4 id="scrollspyHeading3"></h4>
+  <h4 id="scrollspyHeading3"> <div class="card" style="width: 19rem;">
+    <img src="img/riche1.png" class="card-img-top" alt="Richeh">
+  <div class="card-body">
+    <p class="card-text">Richeh</p></h4>
+  <p>Richeh es a primera vista una niña retraída y apática; aunque es talentosa, también es alguien infantil, individualista, terca y tiene un gran resentimiento a las figuras de autoridad que buscan decirle qué hacer. Siente incomodidad con la idea de tener que crecer y desea poder permanecer fiel a ella misma para mantener su autenticidad e individualidad tanto en personalidad como magia.
+Es experta en dibujar pequeños pero eficientes sellos mágicos, los cuales conecta y dibuja con rapidez y está especializada en la magia con cristales, siendo los delicados listones de cristal uno de sus propios hechizos.
+Este individualismo, aunque le permite a Richeh ser ella misma, también la lleva a estar vulnerable en situaciones que ameritan magia fuera de su burbuja.
+</p>
+  <img src="img/riche2.png" width="450px" height="450px" alt=" Richeh">
+   </section>
+   <section class="texto1">
+<h2>Apariencia</h2>
+</section>
+<div class="flex4">
+<p>Richeh es una nena de ojos azul celeste y pelo largo que le llega hasta la espalda baja del mismo color. Su expresión suele estar relajada y viste la túnica de aprendiz del Atelier de Qifrey.
+</p>
+<img src="img/riche3.jpg" width="300px" height="300px" alt=" Richeh">
+</div>
+   </section>
+</section>
+   <section class="flex1">
+  <h4 id="scrollspyHeading4"></h4>
+  <h4 id="scrollspyHeading4"> <div class="card" style="width: 19rem;">
+    <img src="img/tetia3.jpg" class="card-img-top" alt="Tetia">
+  <div class="card-body">
+    <p class="card-text">Tetia</p></h4>
+  <p>Tetia es una chica extremadamente optimista y cariñosa que intenta ayudar a todos los que conoce y mantener un ambiente positivo, buscando ante todo crear magia que brinde felicidad y le de brillo al mundo y a su gente. A Tetia le encanta que le den las gracias y también se las dará a cambio a quien sea que se lo haya dicho.
+</p>
+  <img src="img/tetia2.png" width="500px" height="500px" alt=" Tetia">
+   </section>
+   <section class="texto1">
+  <h2>Apariencia</h2>
+</section>
+<div class="flex5">
+<p>Tetia es una joven de ojos castaños claros y pelo rosa con rulos que suele llevar recogido en dos coletas. Normalmente viste el uniforme de aprendiz de Qifrey, junto con una enagua con volados y botas.
+</p>
+<img src="img/tetia1.jpg" width="300px" height="300px" alt=" Tetia">
+</div>
+   </section>
+</section>
+<section class="imgirls">
+ <img src="img/asddaqwqw.png" width="250px" height="100px" alt=" girls">
+</section>
+
+  <section class="flex1">
+  <h4 id="scrollspyHeading5"></h4>
+  <h4 id="scrollspyHeading5"> <div class="card" style="width: 19rem;">
+    <img src="img/qif.png" class="card-img-top" alt="Qifrey">
+  <div class="card-body">
+    <p class="card-text">Qifrey</p></h4>
+  <p>Qifrey es un brujo y el maestro de Coco. Dirige un Atelier y actualmente tiene cuatro aprendices.
+Es un maestro paciente que comprende la individualidad de sus alumnos. Sin embargo, Qifrey está obsesionado con su objetivo de encontrar los Sombreros de Ala, y su carácter afable se ve a veces ensombrecido por este resentimiento oculto. Esta fue su principal motivación para aceptar a Coco como aprendiz, ya que ella representa una pista fundamental para encontrar los Sombreros de Ala. 
+Debido a la traumática experiencia de casi ahogarse, Qifrey odia el agua y mojarse. La razón por la que se volvió tan hábil con la magia del agua fue porque quería evitar mojarse y encontró la salida controlando eso que tanto detestaba.
+  <img src="img/qif2.png" width="420px" height="420px" alt=" Qifrey">
+   </section>
+   <section class="texto1">
+  <h2>Apariencia</h2>
+</section>
+<div class="flex5">
+<p></p>
+<img src="img/qif2.png" width="500px" height="500px" alt=" Qifrey">
+</div>
+   </section>
+</div>
+
+   
+</div>
+    </div>
+
+
+
     </div> 
 
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
