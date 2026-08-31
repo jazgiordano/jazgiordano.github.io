@@ -104,26 +104,48 @@ button{
     align-items: center;
     gap: 20px;
     color: #0b0b16;
-     font-size: 1.6rem;
-      font-family: "Lugrasimo";
-       background-color: white;
-       margin: 40px;
-       padding: 10px;
-      border-color:rgb(210, 162, 30);
+    font-size: 1.6rem;
+    font-family: "Lugrasimo";
+    background-color: white;
+    margin: 40px;
+    padding: 10px 25px;
+    border-color:rgb(210, 162, 30);
     border-style:dotted;
     border-width: 4px;
 }
+
+#carouselExampleAutoplaying {
+    width: 430px;
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+#carouselExampleAutoplaying .carousel-item img {
+    height: 330px;
+    object-fit: cover;
+}
+
+.flex1 p {
+    margin-bottom: 0;
+}
+
 .separador{
     padding-top: 1.8rem;
-       padding-bottom: 10rem;
+    padding-bottom: 10rem;
     text-align: center;
-
 }
-.flex1{
-     display: flex;
-    align-items: center; 
-    gap: 20px;
-    padding-left: 2rem;
+
+@media (max-width: 900px) {
+    .flex1 {
+        flex-direction: column;
+        padding-right: 1rem;
+        padding-left: 1rem;
+    }
+
+    #carouselExampleAutoplaying {
+        width: 100%;
+        max-width: 520px;
+    }
 }
 .texto1{
       font-size: 1.9rem;
