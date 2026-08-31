@@ -7,31 +7,58 @@
     <title>Witch Hat Atelier</title>
      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="brujitaspag2.css">
+    <style>
+  
+    </style>
 </head>
 
 <body>
 
+<img class="fondo" src="img/fondo4.jpeg" alt="fondo">
+
+<section class= "rectangulo">
+
 <header>
     <div class="botones">
-        <nav>
-        <a href="witchhat.html"><button class="confirma">Inicio</button></a>                       
-         <a href="witchhat3.html"><button class="confirma">Personajes</button></a>  
-          
+       <nav class="navbar bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"><img src="img/brushbug.jpg" width="54px" height="54px" alt="Logo Witch Hat Atelier"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Más información</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Sinopsis</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="witchhat2.html">Sistema de magia</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="witchhat3.html">Personajes</a>
+          </li>
+      </div>
+    </div>
+  </div>
+</nav>
+         
         </nav>
     </div>
-</header>   
-    <div class="encabezado">
-      
-        <h3></h3>
+</header>
     </div>
 <div class="imagentitulopagina2">
-      <img src="img/1000072782.png" width="640px" alt="Logo Witch Hat Atelier">
+      <img src="img/1000072782.png" width="550px" alt="Logo Witch Hat Atelier">
 
       <div class="imagen1">
       <img src="img/1000072778.png" width="490px" height="490px" alt="Petrificacion ">
       </div>
       <div class="titulomagia">
-    <h1>Sistema de Magia</h1>
+    <p>Sistema de Magia</p>
 </div>
 <div class="origen">
     <h2>Origen</h2>
@@ -41,7 +68,7 @@
      <p>Debido al uso indebido generalizado de la magia en el pasado remoto, como la eterna juventud y la creación de monstruos, las brujas modernas han prohibido el uso de cualquier tipo de magia sobre los seres vivos, incluida la magia curativa. Dicha magia se conoce colectivamente como magia prohibida .</p>
 </div>
 <div class="separador">
-    <img src="img/separador 3.png" alt="separador" width="600px">
+    <img src="img/qwqw.png" alt="separador" width="600px" height="250px">
 </div>
  <div class="titulocaracteristicas">
     <h1>Principales Caracteristicas</h1>
@@ -51,9 +78,298 @@
      <p>Debido al uso indebido generalizado de la magia en el pasado remoto, como la eterna juventud y la creación de monstruos, las brujas modernas han prohibido el uso de cualquier tipo de magia sobre los seres vivos, incluida la magia curativa. Dicha magia se conoce colectivamente como magia prohibida .</p>
 </div>
 </div>
+<div class="row">
+  <div class="col-4">
+    <nav id="navbar-example3" class="h-100 flex-column align-items-stretch pe-4 border-end">
+      <nav class="nav nav-pills flex-column">
+        <a class="nav-link" href="#item-1">Hechizos de fuego</a>
+        <nav class="nav nav-pills flex-column">
+          <a class="nav-link ms-3 my-1" href="#item-1-1">Hechizos de agua</a>
+          <a class="nav-link ms-3 my-1" href="#item-1-2">Hechizos de tierra</a>
+        </nav>
+        <a class="nav-link" href="#item-2">Hechizos de viento</a>
+        <a class="nav-link" href="#item-3">Hechizos de luz</a>
+        <nav class="nav nav-pills flex-column">
+        </nav>
+      </nav>
+    </nav>
+  </div>
+
+  <div class="col-8">
+    <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-smooth-scroll="true" class="scrollspy-example-2" tabindex="0">
+      <div id="item-1">
+        <h4>Hechizos de fuego</h4>
+        <p>Los hechizos de fuego son hechizos que se basan en un sigilo de fuego.</p>
+         <section class="flex1">
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Unburning_Flame.webp" class="card-img-top" alt="Unburning " style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Unburning</p>
+        <button type="button" class="btn btn-sm btn-warning" data-bs-toggle="modal" data-bs-target="#modalUnburning">Más info</button>
+      </div>
+    </div>
+
+    <!-- Modal para Unburning -->
+    <div class="modal fade" id="modalUnburning" tabindex="-1" aria-labelledby="modalUnburningLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content" style="background-color: #1a1a1a; border-color: rgb(255, 188, 87);">
+          <div class="modal-header" style="border-color: rgb(255, 188, 87);">
+            <h1 class="modal-title fs-5" id="modalUnburningLabel" style="color: rgb(255, 188, 87);">Unburning Flame</h1>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body" style="color: white;">
+            <p><strong>Descripción:</strong> El hechizo consiste en una variante de sigilo de fuego y varias piedras angulares nunca antes vistas. Produce una llama que no genera calor pero sí luz y puede tocarse sin riesgo de daño, lo que la hace útil por la luz que produce y su capacidad para ahuyentar bestias sin riesgo de lesiones.</p>
+          </div>
+          <div class="modal-footer" style="border-color: rgb(255, 188, 87);">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Kindle_Orb.webp" class="card-img-top" alt="Kindle Orb" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Kindle Orb</p>
+        <button type="button" class="btn btn-sm btn-warning" data-bs-toggle="modal" data-bs-target="#modalKindleOrb">Más info</button>
+      </div>
+    </div>
+
+    <!-- Modal para Kindle Orb -->
+    <div class="modal fade" id="modalKindleOrb" tabindex="-1" aria-labelledby="modalKindleOrbLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content" style="background-color: #1a1a1a; border-color: rgb(255, 188, 87);">
+          <div class="modal-header" style="border-color: rgb(255, 188, 87);">
+            <h1 class="modal-title fs-5" id="modalKindleOrbLabel" style="color: rgb(255, 188, 87);">Kindle Orb</h1>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body" style="color: white;">
+            <p><strong>Descripción:</strong> El sello de bola de fuego es un hechizo que contiene un sigilo de fuego central con piedras angulares de levitación dispuestas a su alrededor. Este hechizo produce una bola de fuego que levitará tanto a sí misma como a cualquier objeto que no sea demasiado pesado directamente encima del glifo.</p>
+          </div>
+          <div class="modal-footer" style="border-color: rgb(255, 188, 87);">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Snugstone.webp" class="card-img-top" alt="Snugstone" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Snugstone</p>
+        <button type="button" class="btn btn-sm btn-warning" data-bs-toggle="modal" data-bs-target="#modalSnugstone">Más info</button>
+      </div>
+    </div>
+
+    <!-- Modal para Snugstone -->
+    <div class="modal fade" id="modalSnugstone" tabindex="-1" aria-labelledby="modalSnugstoneLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content" style="background-color: #1a1a1a; border-color: rgb(255, 188, 87);">
+          <div class="modal-header" style="border-color: rgb(255, 188, 87);">
+            <h1 class="modal-title fs-5" id="modalSnugstoneLabel" style="color: rgb(255, 188, 87);">Snugstone</h1>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body" style="color: white;">
+            <p><strong>Descripción:</strong> El hechizo consiste en un sigilo de fuego, claves de bóveda de columna invertidas y una clave de bóveda radial. Irradia calor hacia afuera sin necesidad de una llama y se usa en la piedra de arrullo , un objeto que se usa para mantenerte caliente mientras duermes.</p>
+          </div>
+          <div class="modal-footer" style="border-color: rgb(255, 188, 87);">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </h4>
+      </div>
+      <div id="item-1-1">
+        <h5>Hechizos de agua</h5>
+        <p>Los hechizos de agua son hechizos que se basan en un sigilo de agua.</p>
+                 <section class="flex1">
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Rainmaker_Glyph.webp" class="card-img-top" alt="Rainmaker Glyph" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Rainmaker</p>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Rising_Wave.webp" class="card-img-top" alt="Rising Wave" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Rising Wave</p>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Surging_Stage.webp" class="card-img-top" alt="Surging Stage" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Stage</p>
+      </div>
+    </div>
+      </div>
+       <section class="flex1">
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Water_Shot.webp" class="card-img-top" alt="Water Shot" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Water Shot</p>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Water_Pen.webp" class="card-img-top" alt="Water Pen" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Water Pen</p>
+      </div>
+    </div>
+  </h4>
+      </div>
+    </div>
+    
+      <div id="item-1-2">
+        <h5>Hechizos de tierra</h5>
+        <p>Los hechizos de tierra son hechizos que se basan en un sigilo de tierra.</p>
+         <section class="flex1">
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Stone_Weave_Skein.webp" class="card-img-top" alt="Unburning " style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Stone Weave</p>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Integration.webp" class="card-img-top" alt="Integration" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Integration</p>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/bedsand.webp" class="card-img-top" alt="Sand" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Bed of Sand</p>
+      </div>
+    </div>
+    <section class="flex1">
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Wall_Breaker-0.webp" class="card-img-top" alt="Wall Breaker" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Wall Breaker</p>
+      </div>
+    </div>
+  </h4>
+      </div>
+      <div id="item-1-1">
+        <h5>Hechizos de viento</h5>
+        <p>Los hechizos de viento son hechizos basados ​​en una o más de las variedades de sigilos de viento.</p>
+                 <section class="flex1">
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Gathering_Winds.webp" class="card-img-top" alt="Gathering Wind" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Grasping Wind</p>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Skysoar_Seal.webp" class="card-img-top" alt="Rising Wave" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Skysoar</p>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Surging_Stage.webp" class="card-img-top" alt="Surging Stage" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Stage</p>
+      </div>
+    </div>
+      </div>
+       <section class="flex1">
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Sylph_Shoes_Seal.webp" class="card-img-top" alt="Sylph Shoes" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Sylph Shoes</p>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Pegasus_Carriage_Seal.webp" class="card-img-top" alt="Pegasus Carriage" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Pegasus Carriage</p>
+      </div>
+    </div>
+  </h4>
+      </div>
+    </div>
+      </div>
+      <div id="item-2">
+        <h4>Hechizos de luz</h4>
+        <p>Los hechizos de luz son hechizos basados ​​en el sigilo de luz. Como afirma <a href="witchhat3.html" style="color: rgb(255, 188, 87);">Olruggio</a> , la magia de luz es técnicamente una variante de la magia de fuego, pero es lo suficientemente distinta en su uso y diseño como para tener su propia categoría.</p>
+         <section class="flex1">
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Phoenix_Portent.webp" class="card-img-top" alt="Phoenix Portent" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Phoenix Flame</p>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Dancing_Lights.webp" class="card-img-top" alt="Dancing Lights" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Dancing Lights</p>
+      </div>
+    </div>
+  </h4>
+
+    <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/Light_Beam-0.webp" class="card-img-top" alt="Light Beam" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Light Beam</p>
+      </div>
+    </div>
+     <div class="card" style="width: 12rem; height: 17rem;">
+      <img src="img/46_19_Crystal_Light_Bangles_Glyph.webp" class="card-img-top" alt="Light Beam" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Crystal Light</p>
+      </div>
+    </div>
+  </h4>
+      </div>
+    </div>
+  </div>
+
+</div>
+  <div class="titulocaracteristicas" style="padding: 2rem 0;">
+    <h1>Excepciones</h1>
+     <div class="card" style="width: 12rem; height: 17rem; margin-top: 2rem;">
+      <img src="img/Qifrey_memory_erasure.webp" class="card-img-top" alt="Phoenix Portent" style="width: 100%; height: 12rem; object-fit: cover;">
+      <div class="card-body">
+        <p class="card-text">Borrado de memoria</p>
+      </div>
+    </div>
+</div>
+
+<div class="separador">
+    <img src="img/qwqws.png" alt="separador" width="630px" height="300px">
+</div>  
 
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+
+</section>
+<footer class="footer">
+    <p>Página hecha por Jazmín Giordano</p>
+    <p>&copy; 2026 Witch Hat Atelier. Shirahama Kamome</p>
+  
+</footer>
 
 </body>
 </html>

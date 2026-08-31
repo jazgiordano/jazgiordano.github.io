@@ -7,23 +7,52 @@
     <title>Witch Hat Atelier</title>
      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="brujitaspag3.css">
+    <style>
+      .dropdown-menu .dropdown-item { color: white; transition: 0.2s; }
+      .dropdown-menu .dropdown-item:hover { background-color: rgb(255, 188, 87); color: #1a1a1a; font-weight: bold; }
+      .nav-link:hover { opacity: 0.8; }
+    </style>
+
 </head>
 
 <body>
 
 
+<section class= "rectangulo">
+
 <header>
     <div class="botones">
-        <nav>
-        <a href="witchhat.html"><button class="confirma">Inicio</button></a>                       
-         <a href="witchhat2.html"><button class="confirma">Sistema de magia</button></a>  
+       <nav class="navbar bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"><img src="img/brushbug.jpg" width="54px" height="54px" alt="Logo Witch Hat Atelier"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Más información</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Sinopsis</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="witchhat2.html">Sistema de magia</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="witchhat3.html">Personajes</a>
+          </li>
+      </div>
+    </div>
+  </div>
+</nav>
          
         </nav>
     </div>
 </header>
-    <section class="encabezado">
-        <h3></h3>
-    </section>
+
 
     <section class="imagentitulopagina3">
         <img src="img/t_character.png" width="600px" height="350px" alt="Logo Witch Hat Atelier">
@@ -31,21 +60,22 @@
       <section class="encabezadopersonajes">
         <h3>Personajes</h3>
     </section>
-<nav id="navbar-example2" class="navbar bg-body-tertiary px-3 mb-3">
+<nav id="navbar-example2" class="navbar px-3 mb-3" style="background-color: #1a1a1a;">
   <ul class="nav nav-pills">
     <li class="nav-item">
-      <a class="nav-link" href="#scrollspyHeading1">Coco</a>
+      <a class="nav-link" href="#scrollspyHeading1" style="color:  rgba(250, 243, 143, 0.863); font-weight: bold;">Coco</a>
     </li>
     <li class="nav-item">
-      <a class="nav-link" href="#scrollspyHeading2">Agott</a>
+      <a class="nav-link" href="#scrollspyHeading2" style="color: rgba(200, 158, 255, 0.863); font-weight: bold;">Agott</a>
     </li>
     <li class="nav-item dropdown">
-      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Dropdown</a>
-      <ul class="dropdown-menu">
-        <li><a class="dropdown-item" href="#scrollspyHeading3">Richeh</a></li>
-        <li><a class="dropdown-item" href="#scrollspyHeading4">Tetia</a></li>
-        <li><hr class="dropdown-divider"></li>
-        <li><a class="dropdown-item" href="#scrollspyHeading5">Qifrey</a></li>
+      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false" style="color: rgb(238, 238, 238); font-weight: bold;">Más Personajes</a>
+      <ul class="dropdown-menu" style="background-color: #1a1a1a; border-color: rgb(28, 24, 255);">
+        <li><a class="dropdown-item" href="#scrollspyHeading3" style="color: rgb(162, 199, 255);">Richeh</a></li>
+        <li><a class="dropdown-item" href="#scrollspyHeading4" style="color: rgb(250, 197, 255);">Tetia</a></li>
+        <li><hr class="dropdown-divider" style="border-color: rgb(28, 24, 255);"></li>
+        <li><a class="dropdown-item" href="#scrollspyHeading5" style="color: rgb(202, 249, 255);">Qifrey</a></li>
+        <li><a class="dropdown-item" href="#scrollspyHeading6" style="color: rgb(199, 198, 255);">Oruggio</a></li>
       </ul>
     </li>
   </ul>
@@ -56,7 +86,7 @@
     <img src="img/coco1.png" class="card-img-top" alt="Coco">
   <div class="card-body">
     <p class="card-text">Coco</p></h4>
-  <p>Coco es una nena brillante y optimista. Al no ser parte de la sociedad de los Brujos y haber sido criada como una pueblerina más que veía el encanto de la magia desde fuera, siempre tuvo un gran entusiasmo acerca de todo lo que la involucraba. Incluso los dibujos mas simples eran capaces de llenarla de asombro y dejarla observando con gran curiosidad. Coco realmente ama la magia. El hechizo que provocó el desencadenante para que Coco se enamorara de ella fue uno simple, el cuál mas adelante, se nos es revelado que fue diseñado por Oruggio, el Ojo Vigilante del Atelier del maestro que la tomó de Aprendiz, Qifrey.  Este consistía en una piedra que al ser pisada producia un brillo, marcando un camino que ofrecía una experiencia mágica a cualquiera que caminara sobre ellos. La especialidad de Coco al dibujar son las líneas rectas y las formas mas simples, pero su punto más fuerte es su habilidad para formar estrategias e ideas que son de gran ayuda para salir de varias situaciones con sus compañeras a lo largo de la historia.</p>
+  <p>Coco es una nena brillante y optimista. Al no ser parte de la sociedad de los Brujos y haber sido criada como una pueblerina más que veía el encanto de la magia desde fuera, siempre tuvo un gran entusiasmo acerca de todo lo que la involucraba. Incluso los dibujos mas simples eran capaces de llenarla de asombro y dejarla observando con gran curiosidad. La especialidad de Coco al dibujar son las líneas rectas y las formas mas simples, pero su punto más fuerte es su habilidad para formar estrategias e ideas que son de gran ayuda para salir de varias situaciones con sus compañeras a lo largo de la historia.</p>
   <img src="img/coco2.png" width="450px" height="450px" alt=" Coco">
 </section>
 <section class="texto1">
@@ -75,7 +105,7 @@ Al inicio de la historia usa un vestido blanco sencillo mientras trabajaba en la
     <img src="img/agott2.png" width="480px" height="370px" class="card-img-top" alt="Agott">
   <div class="card-body">
     <p class="card-text">Agott</p></h4>
-  <p>Agott es una joven aprendiz de bruja en el Atelier de Qifrey, siendo ella la más experimentada de sus aprendices. Es parte de la famosa Familia Arkrome, quienes han trabajado como bibliotecarios de la Torre de Tomos durante generaciones. Espera desarrollar sus habilidades lo suficiente como para convertirse en una bibliotecaria de la torre algún día y demostrarle a su familia que es merecedora de su lugar.
+  <p>Agott es una joven aprendiz de bruja en el Atelier de Qifrey, siendo ella la más experimentada de sus aprendices.
 Agott es una aprendiz cohibida y tajante, pero a la vez ambiciosa. Parece sufrir de problemas de autoestima y no lleva bien el ser percibida como alguien corriente, queriendo probar constantemente que es capaz. Tiende a pagar su frustración con aquellos que considera inferiores a ella o los que son muy ingenuos en su percepción de la magia.
 Se toma mucho más en serio sus estudios mágicos que el resto de las aprendices, tiende a centrarse en que aún tiene que aprender y conseguir muchas cosas, lo cual la lleva a expresar frecuentemente frustración ante su progreso actual.
   </p>
@@ -88,9 +118,7 @@ Se toma mucho más en serio sus estudios mágicos que el resto de las aprendices
 <p>Agott tiene los ojos de un color amatista y el pelo corto y rizado, de un color negro, ocasional mente coloreado de morado oscuro. Lleva el uniforme del atelier de Qifrey, como el resto de sus aprendices. Suele tener una expresión seria.</p>
 <img src="img/agott3.jpg" width="300px" height="300px" alt=" Agott">
 </div>
-   </section>
-  </section>
-   <section class="flex1">
+ <section class="flex1">
   <h4 id="scrollspyHeading3"></h4>
   <h4 id="scrollspyHeading3"> <div class="card" style="width: 19rem;">
     <img src="img/riche1.png" class="card-img-top" alt="Richeh">
@@ -112,6 +140,7 @@ Este individualismo, aunque le permite a Richeh ser ella misma, también la llev
 </div>
    </section>
 </section>
+<section class= "rectangulo">
    <section class="flex1">
   <h4 id="scrollspyHeading4"></h4>
   <h4 id="scrollspyHeading4"> <div class="card" style="width: 19rem;">
@@ -132,8 +161,8 @@ Este individualismo, aunque le permite a Richeh ser ella misma, también la llev
 </div>
    </section>
 </section>
-<section class="imgirls">
- <img src="img/asddaqwqw.png" width="250px" height="100px" alt=" girls">
+<section class="imgirls" style="text-align: center; padding: 2rem 0;">
+ <img src="img/asddaqwqw.png" width="350px" height="140px" alt=" girls">
 </section>
 
   <section class="flex1">
@@ -150,9 +179,32 @@ Debido a la traumática experiencia de casi ahogarse, Qifrey odia el agua y moja
    <section class="texto1">
   <h2>Apariencia</h2>
 </section>
-<div class="flex5">
-<p></p>
+<div class="flex6">
+<p>Qifrey es un hombre de cabello blanco ondulado y de un ojo celeste. Suele vestir una túnica blanca con un adorno de color latón que conecta la prenda, así como botones del mismo color al lado de este. Calza botas de cuero anchas y lleva un gorro puntiagudo con una larga cinta negra como su ornamento en la punta, junto con unos lentes chiquitos. El cristal izquierdo es transparente y el derecho oscuro. En ocasiones, no lleva la parte superior de la túnica, dejando ver un púlover de cuello alto negro hecho de cuero con mangas largas que lleva debajo. 
+</p>
 <img src="img/qif2.png" width="500px" height="500px" alt=" Qifrey">
+</div>
+   </section>
+</div>
+<section class="flex1">
+  <h4 id="scrollspyHeading6"></h4>
+  <h4 id="scrollspyHeading6"> <div class="card" style="width: 19rem;">
+    <img src="img/oru1.png" class="card-img-top" alt="Oruggio">
+  <div class="card-body">
+    <p class="card-text"><a href="witchhat2.html#item-2" style="color: inherit; text-decoration: none;">Oruggio</a></p></h4>
+  <p>Oruggio es el Ojo Vigilante del Atelier de Qifrey. Al principio puede parecer irritable y con una forma de hablar brusca, pero su magia habla por él y suele describirse como "cálida".
+Es un talentoso inventor y ha creado numerosos artilugios, entre sus más célebres, el Sendero de Piedra Brillante o los Anillos de Enlace (usados para un secado rápido) y es muy conocido entre sus compañeros brujos por sus inventos. Su especialidad es la magia basada en el fuego y la luz.
+Oruggio es una persona genuinamente amable y cariñosa. Cuida de Qifrey y sus aprendices en el Atelier, creando objetos mágicos para brindarles comodidad. Olruggio es conocido por su mala gestión de plazos y por trabajar en exceso, quedándose despierto hasta tarde para terminar los encargos. Tiene una alimentación cuestionable, a menudo está cansado y a veces luce un rostro demacrado con ojeras. A pesar de ello, insiste en la importancia de los buenos hábitos y el sueño para las aprendices de Qifrey. 
+ </p>
+  <img src="img/oru2.png" width="460px" height="400px" alt="Oruggio">
+   </section>
+   <section class="texto1">
+  <h2>Apariencia</h2>
+</section>
+<div class="flex7">
+<p>Oruggio es un hombre de estatura promedio, con cabello negro corto, ojos azules y una barba descuidada. Viste un camisón blanco de mangas largas y anchas, una falda negra y un cinturón marrón. El exterior de su capa es negro, mientras que el interior es azul, y la parte delantera presenta diseños azules y dorados. Tres borlas doradas cuelgan de la parte delantera de la capucha, que es grande y puntiaguda. La tela de la capa es pesada, lo que hace que siempre camine encorvado. Su gorro es de color negro con un borde dorado en la parte inferior. Dos diamantes adornan la parte delantera: uno en forma de medio diamante en la parte inferior y otro en el centro. La borla que adorna la punta de su gorro es sencilla y dorada.
+</p>
+<img src="img/oru2.png" width="460px" height="400px" alt=" Oru">
 </div>
    </section>
 </div>
@@ -163,6 +215,9 @@ Debido a la traumática experiencia de casi ahogarse, Qifrey odia el agua y moja
 
 
     </div> 
+   </section>
+  </section>
+  </section>
 
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>

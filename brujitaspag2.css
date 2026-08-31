@@ -2,17 +2,61 @@
   font-family: "Lugrasimo";
   src: url('fonts/Lugrasimo-Regular.ttf');
 }
+@font-face {
+     font-family: "Leah";
+  src: url('fonts/FleurDeLeah-Regular.ttf');
+}
+@font-face {
+     font-family: "Ball";
+  src: url('fonts/Playball-Regular.ttf');
+}
+@font-face {
+     font-family: "Roma";
+  src: url('fonts/Romanesco-Regular.ttf');
+}
+
 
 body{
-background-color: #0b0b16;
+margin-top: 90px;    
+background-color: #000000;
 font-family: "Lugrasimo";
-}
+
+ }
+       body {
+            color: white;
+        }
+        .card-body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .card-body .btn {
+            margin-top: auto;
+        }
+        
+.fondo{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    }
+.rectangulo{
+    background-color:#000000;
+            padding: 20px;
+            width: 80%;
+            margin: 30px auto;
+            overflow: hidden;
+}         
 .imagentitulopagina2{
      text-align: center;
+     padding-top: 3rem;
 
 }
+
 button{
-    
+    font-family: "Leah";
     color:  rgb(255, 188, 87);
     border-color: rgb(255, 188, 87);
     border-radius: 5px;
@@ -22,25 +66,25 @@ button{
   padding: 1%;
  
 
-
 }
 .botones{
     text-align: center;
 
 }
 .confirma{
-    background-color: #0b0b16;
+    background-color: #000000;
     font-family: "Lugrasimo";
 
 }
 
 #cancelar{
-    background-color: #0b0b16;
+    background-color: #000000;
     font-family: "Lugrasimo";
 }
 .titulomagia{
-    font-size:  1.5rem;
-    font-family: "Lugrasimo";
+     padding-top: 3rem;
+    font-size:  4.2rem;
+    font-family: "Roma";
     color: rgb(255, 188, 87);
 }
 .origen{
@@ -49,10 +93,26 @@ button{
     color: rgb(255, 255, 255);
 }
 .textomagia{
-    font-size: 2rem;
+    font-size: 1.7rem;
+     padding-top: 2rem;
+    padding-left: 4rem;
+     padding-right: 4rem;
+        width: 80%;
+        margin: 30px auto;
+      border-color: white;
+       text-align: center;
+    border-style: solid;
+    border-width: 4px;
     font-family: "Lugrasimo";
      color:  #ffffff;
 }
+
+.separador{
+     padding-top: 4rem;
+       padding-bottom: 5rem;
+    text-align: center;
+
+     }
 .titulocaracteristicas{
     font-size:  1.3rem;
     font-family: "Lugrasimo";
@@ -61,7 +121,28 @@ button{
 }
 .textocaracteristicas{
     font-size: 1.5rem;
+       padding-bottom: 5rem;
+ padding-left: 4rem;
+     padding-right: 4rem;
     font-family: "Lugrasimo";
      color:  #ffffff;
      text-align: start;
 }
+.footer{
+    text-align:center;
+    background-color:rgb(2, 2, 2);
+
+}
+[id^="item-"]{
+    margin-bottom: 3rem;
+}
+.flex1{
+    display: flex;
+    flex-wrap: wrap;
+    padding-right: 3rem;
+    margin-bottom: 2rem;
+    align-items: center;
+    gap: 20px;
+    color: #0b0b16;
+    overflow: hidden;
+    }
